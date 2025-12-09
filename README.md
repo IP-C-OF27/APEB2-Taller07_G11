@@ -16,7 +16,7 @@
  * @version 1.0
  */
 
-public class Ejercicio01_AdivinaNumero {
+public class Ejercicio01_Figuras {
     //AQUÍ AGREGUE TODO SU CÓDIGO...
 }
 
@@ -28,13 +28,13 @@ public class Ejercicio01_AdivinaNumero {
 
 ## Construcción de programas usando la estructura de control repetitiva for
 
----
+
 ### Ejercicio01
 ---
 
-Con el objetivo practicar el uso del ciclo repetitivo for, se propone que dado un límite, se presenten las siguientes figuras. Por ejemplo si el límite es 4: 
+Con el objetivo practicar el uso del ciclo repetitivo **for**, se propone que dado un límite, se presenten las siguientes figuras. Por ejemplo si el límite es **4**: 
 
-Figura 1:
+***Figura 1***:
 
 ```
 *
@@ -43,7 +43,7 @@ Figura 1:
 ****
 ```
 
-Figura 2:
+***Figura 2***:
 
 ```
      *
@@ -52,7 +52,7 @@ Figura 2:
   *******
 ```
 
-Figura 3:
+***Figura 3***:
 
 ```
      *
@@ -75,13 +75,13 @@ Escriba un programa que permita presentar la siguiente serie:
 
 ## Construcción de programas usando arreglos unidimensionales
 
----
+
 ### Ejercicio03
 ---
 
 Genera una aplicación que permita ingresar valores a un arreglo de cadenas. El arreglo almacena el número de elementos que el usuario lo disponga. Se puede plantear el escenario que se ingresen nombres de marcas de vehículos.
 
-Por ejemplo, si el usuario decide ingresar 5 marcas; el arreglo solo debe permitir ingresar ese número elementos.
+Por ejemplo, si el usuario decide ingresar 5 marcas; el arreglo solo debe permitir ingresar ese número de elementos.
 
 Considerar las siguientes excepciones, no se contabilizan dentro del número de elementos, marcas que empiecen con las letras
 A, C, T.
@@ -105,7 +105,7 @@ double[] promedios = {10, 10, 9.1, 7, 6.1, 4, 8};
 String[] estudiantes = {"Kimberly Gonzalez", "Mark Hogan", "Teresa Martinez", "Julia Johnson", "Mark Cook", "Jennifer Manning", "Juan Vasquez"};
 ```
 
-Genere  los datos para el arreglo
+Genere los datos para el arreglo
 ```
 String[] promediosCualitativos = new String[7];
 
@@ -147,7 +147,7 @@ Modifique el ciclo repetitivo para que salga del mismo, cuando el usuario ingres
 ### Ejercicio07
 ---
 
-El primer ciclo paralelo C, cuenta con 28 estudiantes, de los cuales al finalizar el ciclo, la Dirección de la carrera de Computación a solicitado las siguientes estadísticas en función a los promedios obtenidos del ciclo por estudiantes (use 1 arreglo, no matrices, y para el promedio por estudiante, no ingrese el valor, si se debe autogenerar). 
+El primer ciclo paralelo C, cuenta con 24 estudiantes, de los cuales al finalizar el ciclo, la Dirección de la carrera de *Computación* a solicitado las siguientes estadísticas en función a los promedios obtenidos del ciclo por estudiantes *(use 1 arreglo, no matrices, y para el promedio por estudiante, no ingrese el valor, si se debe autogenerar)*. 
 
 - Promedio del ciclo, del paralelo C. 
 - Listado de estudiantes con su nota por encima del promedio. 
