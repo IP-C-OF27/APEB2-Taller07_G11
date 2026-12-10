@@ -34,7 +34,7 @@ public class Ejercicio01_Figuras {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
         int lim;
-        System.out.print("Deme lim");
+        System.out.print("Deme lim: ");
         lim = tcl.nextInt();
         System.out.println("Figura 1: ");
         for (int i = 1; i <= lim; i++) {
