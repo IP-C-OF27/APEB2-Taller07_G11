@@ -14,17 +14,17 @@ public class Ejercicio02_SerieNum {
         fib = a + b;
         System.out.println("Fibonaccis / Primos: ");
         while (cantPrimos <= lim) {
-            for (int j = 2; j < sec; j++) {
-                if (sec % j == 0) {
+            for (int i = 2; i < sec; i++) {
+                if (sec % i == 0) {
                     esPrimo = false;
                     break;
                 }
             }
             if (esPrimo == true) {
+                System.out.print(fib + "/" + sec + ", ");
                 fib = a + b;
                 a = b;
                 b = fib;
-                System.out.print(fib + "/" + sec + ", ");
                 cantPrimos++;
             }
             sec++;
@@ -37,6 +37,6 @@ public class Ejercicio02_SerieNum {
  * EVIDENCIA DEL RUN:
  * run:
  * Fibonaccis / Primos: 
-1/2, 2/3, 3/5, 5/7, 8/11, 13/13, 21/17, 34/19, 55/23, 89/29, 
-BUILD SUCCESSFUL (total time: 0 seconds)
+1/2, 1/3, 2/5, 3/7, 5/11, 8/13, 13/17, 21/19, 34/23, 55/29, 
+BUILD SUCCESSFUL (total time: 1 second)
  */
