@@ -1,7 +1,16 @@
 import java.util.Arrays;
 import java.util.Scanner;
-/**
- * Ejercicio 03: "Texto del enunciado del ejercicio/problema...."
+/*
+ * Ejercicio 03: Genera una aplicación que permita ingresar valores a un arreglo 
+de cadenas. El arreglo almacena el número de elementos que el usuario lo 
+disponga. Se puede plantear el escenario que se ingresen nombres de marcas de 
+vehículos.
+
+Por ejemplo, si el usuario decide ingresar 5 marcas; el arreglo solo debe 
+permitir ingresar ese número de elementos.
+
+Considerar las siguientes excepciones, no se contabilizan dentro del número 
+de elementos, marcas que empiecen con las letras A, C, T.
  *
  * @author Nicolás , Santiago
  * @version 1.0
@@ -11,37 +20,47 @@ public class Ejercicio03_Aplicacion {
 
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
-        //Sintaxis:
-        //DECLARACION DEL ARREGLO  INICIALIZACION DEL ARREGLO
-        //tipoArreglo nombArr [] = new tipoArreglo [cantidadValores];
-        int cont = 1, lim;
-        System.out.print("Deme el lim: ");
-        lim = tcl.nextInt();
-        String marcas[] = new String[lim];
+        int tamano = 0;
         String marca;
-        while (cont < lim) {
-            while (true) {
-                System.out.print("Deme marca: ");
+        System.out.print("Deme el tamano: ");
+        tamano = tcl.nextInt();
+        String marcas[] = new String[tamano];
+        for (int i = 0; i < marcas.length; i++) {
+            while(true){
+                System.out.print("Deme la marca: ");
                 marca = tcl.next();
-                if (marca.charAt(0) != 'A' && marca.charAt(0) != 'C'
-                        && marca.charAt(0) != 't') {
+                char ini = marca.charAt(0);
+                if(ini != 'A' && ini != 'C' && ini != 'T')
                     break;
-                }
+                else
+                    System.out.println("Error marca");
             }
-            marcas[cont] = marca;
-            cont++;
+            marcas[i] = marca; 
         }
-        System.out.println("MARCAS INGRESADAS: " + Arrays.toString(marcas));
+        System.out.println("INGRESOS EXITOSOS LAS MARC INGR SON:");
+        System.out.println(Arrays.toString(marcas));
+        /*for (String marca1 : marcas) {
+            System.out.println(marca1);
+        }*/
     }
 }
 
 /**
  * *
- * Deme el lim: 3
-Deme marca: Casa
-Deme marca: Adidas
-Deme marca: Silaa
-Deme marca: Nike
-MARCAS INGRESADAS: [null, Silaa, Nike]
-BUILD SUCCESSFUL (total time: 26 seconds)
+ run:
+Deme el tamano: 3
+Deme la marca: Toyota
+Error marca
+Deme la marca: Apple
+Error marca
+Deme la marca: Cassio
+Error marca
+Deme la marca: Mcdonald
+Deme la marca: Samsung
+Deme la marca: Kfc
+INGRESOS EXITOSOS LAS MARC INGR SON:
+Mcdonald
+Samsung
+Kfc
+BUILD SUCCESSFUL (total time: 34 seconds)
  */
